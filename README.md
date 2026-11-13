@@ -6,7 +6,7 @@
 <div align="center">
   <img src="https://i.imgur.com/Eqy6dM9.png" alt="Projet 1" width="600" height="800">
 
-  <h1 align="center">Projet 1 - Testeur d'interface matrice</h1>
+  <h1 align="center">Projet 1 : Testeur d'interface matrice</h1>
 
   <p align="center">
     Projet d'école pour le cours <strong>243-33A-MO : Microcontrôleur 2</strong><br />
@@ -24,22 +24,17 @@ Le programme lit les entrées de la carte, affiche les valeurs sur la matrice et
 
 ## Fonctionnalités
 
-- Affichage des valeurs du potentiomètre, de la photorésistance et de l'encodeur.
-- Affichage de l'état des boutons haut, bas, gauche, droite, A, B et C.
-- Lecture de l'encodeur avec une interruption.
-- Test des DEL RGB avec les boutons A, B et C.
-- Messages dans le port série quand un bouton est appuyé.
-- Modes d'animation sur la matrice :
-  - `Gauche + Bas + B` active ou désactive l'animation de couleurs.
-  - `Haut + Bas + C` active ou désactive l'animation personnalisée.
+Le programme affiche les valeurs du potentiomètre, de la photorésistance et de l'encodeur. Il affiche aussi l'état des boutons haut, bas, gauche, droite, A, B et C.
+
+L'encodeur est lu avec une interruption. Les boutons A, B et C servent à tester les DEL RGB. Un message est envoyé dans le port série quand un bouton est appuyé.
+
+La matrice a deux modes d'animation. `Gauche + Bas + B` active ou désactive l'animation de couleurs. `Haut + Bas + C` active ou désactive l'animation personnalisée.
 
 ## Fait avec
 
-- [![C++][cpp-shield]][cpp-url]
-- Arduino Mega 2560
-- PlatformIO
-- Arduino Framework
-- MOMO RGB Matrix
+[![C++][cpp-shield]][cpp-url]
+
+Arduino Mega 2560, PlatformIO, Arduino Framework et MOMO RGB Matrix.
 
 ## Structure du projet
 
